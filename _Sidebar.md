@@ -8,5 +8,6 @@
 [安全接入——客户端](https://github.com/Tencent/soter/wiki/%E5%AE%89%E5%85%A8%E6%8E%A5%E5%85%A5%E2%80%94%E2%80%94%E5%AE%A2%E6%88%B7%E7%AB%AF)<br>
 [安全接入——后台](https://github.com/Tencent/soter/wiki/%E5%AE%89%E5%85%A8%E6%8E%A5%E5%85%A5%E2%80%94%E2%80%94%E5%90%8E%E5%8F%B0)<br>
 接口文档<br>
+[客户端接口文档](https://tencent.github.io/soter/client-javadoc/)<br>
 [后台接口文档](https://github.com/Tencent/soter/wiki/%E5%90%8E%E5%8F%B0%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)<br>
 
