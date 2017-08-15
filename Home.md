@@ -1,3 +1,7 @@
+如有需要，可以添加下面的QQ群，用于讨论TENCENT SOTER相关技术问题：
+
+![qqgroup_qrcode](https://github.com/WeMobileDev/article/blob/master/assets/soter/SOTER%E4%BA%A4%E6%B5%81%E7%BE%A4%E7%BE%A4%E4%BA%8C%E7%BB%B4%E7%A0%81.png)
+
 ## 什么是TENCENT SOTER
 
 TENCENT SOTER是一种生物认证标准，同时也是腾讯生物认证平台。TENCENT SOTER主要着眼于如何安全、高效并简单地使用你设备上的传感器进行鉴权——最重要，也是目前用到最多的就是指纹传感器。
