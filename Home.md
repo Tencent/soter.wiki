@@ -37,7 +37,7 @@ TENCENT SOTER是一种生物认证标准，同时也是腾讯生物认证平台�
 ## 有多少设备已经支持TENCENT SOTER
 
 截止2017年6月2日，已经有超过**2.3亿**设备支持了TENCENT SOTER。通过[这个网址](http://mp.weixin.qq.com/s/IRI-RCGsVB2WiPwUCGcytA)可以了解目前哪些厂商的哪些机型已经支持了TENCENT SOTER。
-2018年1月17日已支持机型如下：
+2018年1月17日已支持机型如下（请搜索具体型号）：
 品牌	机型
 ALL	ALL
 OPPO	ALL
